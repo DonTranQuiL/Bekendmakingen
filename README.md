@@ -93,7 +93,14 @@ This integration was created with significant collaboration, testing, and debugg
 
 ## 🛠 Installation
 
-### Method 1: HACS (Recommended)
+### Method 1: Marketplace (Home Assistant 2026.11 and newer, recommended)
+
+[![Open your Home Assistant instance and open this repository in the Marketplace.](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=DonTranQuiL&repository=Bekendmakingen&category=integration)
+
+1. In Home Assistant, go to **Settings > Marketplace** and search for **Bekendmakingen** (or use the button above).
+2. Open it and select **Install**. The setup starts right away, no restart needed.
+
+### Method 2: HACS (Home Assistant before 2026.11)
 Bekendmakingen is in the **HACS default list**, so no custom repository is needed:
 
 1. Open **HACS** and search for **Bekendmakingen**.
@@ -107,7 +114,7 @@ If Bekendmakingen does not show up in the HACS search yet, click the 3-dots menu
 
 </details>
 
-### Method 2: Manual
+### Method 3: Manual
 1. Download the `bekendmakingen` folder from this repo.
 2. Copy it into your Home Assistant `custom_components/` directory.
 3. **Restart Home Assistant.**
