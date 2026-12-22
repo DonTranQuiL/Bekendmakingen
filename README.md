@@ -22,6 +22,9 @@
   <a href="https://github.com/DonTranQuiL/bekendmakingen/actions">
     <img src="https://img.shields.io/github/actions/workflow/status/DonTranQuiL/bekendmakingen/hacs.yaml?style=for-the-badge&label=HACS%20VALIDATION&color=5dbb0f" alt="HACS Validation">
   </a>
+  <a href="https://github.com/DonTranQuiL/Bekendmakingen/actions/workflows/codeql.yml">
+    <img src="https://img.shields.io/github/actions/workflow/status/DonTranQuiL/Bekendmakingen/codeql.yml?style=for-the-badge&label=CodeQL" alt="CodeQL">
+  </a>
 
   <!-- Code Quality -->
   <a href="https://github.com/pre-commit/pre-commit">
@@ -233,6 +236,13 @@ content: |2-
     ---
     {% endfor %}
 ```
+
+## 🔒 Security & Privacy
+
+- **Automated security scanning:** Continuously scanned on every commit, pull request, and weekly schedule with [GitHub CodeQL](https://github.com/DonTranQuiL/Bekendmakingen/actions/workflows/codeql.yml) and **Dependabot** vulnerability alerts.
+- **No telemetry or tracking:** This integration does not collect analytics or phone home — it only communicates with its configured data source and your local Home Assistant instance.
+- **Responsible disclosure:** Private vulnerability reporting is enabled. See [SECURITY.md](https://github.com/DonTranQuiL/Bekendmakingen/security/policy) to report a security issue privately.
+
 [hacs]: https://hacs.xyz
 [hacs_badge]: https://img.shields.io/badge/HACS-Default-41BDF5.svg?style=for-the-badge
 [maintenance_badge]: https://img.shields.io/badge/Maintained%3F-yes-green.svg?style=for-the-badge
